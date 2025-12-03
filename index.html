@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Курсы с WebHacker</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <h1><i class="fas fa-graduation-cap"></i> Каталог курсов</h1>
+        <div class="stats">
+            <button id="refresh-btn"><i class="fas fa-sync-alt"></i> Обновить данные</button>
+        </div>
+    </header>
+
+    <main>
+        <div class="filters">
+            <input type="text" id="search-input" placeholder="Поиск курсов...">
+            <div class="custom-select" id="sort-select">
+                <div class="select-selected">
+                    <i class="fas fa-sort"></i>
+                    <span>По умолчанию</span>
+                    <i class="fas fa-chevron-down arrow"></i>
+                </div>
+                <div class="select-items">
+                    <div class="select-item" data-value="default">
+                        <i class="fas fa-sort"></i>
+                        <span>По умолчанию</span>
+                    </div>
+                    <div class="select-item" data-value="students">
+                        <i class="fas fa-users"></i>
+                        <span>По количеству студентов</span>
+                    </div>
+                    <div class="select-item" data-value="title">
+                        <i class="fas fa-font"></i>
+                        <span>По названию</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div id="courses-container" class="courses-grid">
+            <!-- Курсы загрузятся здесь -->
+        </div>
+    </main>
+
+    <footer>
+        <p class="date-loader">Проект по парсингу данных | Обновлено: <span id="update-date">03.12.2025</span></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
