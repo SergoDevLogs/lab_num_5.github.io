@@ -1,0 +1,203 @@
+body {
+    min-width: 350px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background: 
+    radial-gradient(circle at 20% 50%, rgba(5, 76, 118, 0.8) 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, rgba(71, 28, 58, 0.6) 0%, transparent 50%),
+    linear-gradient(180deg, 
+        #054c76 0%,
+        #0a3a5c 25%,
+        #0c192a 60%,
+        #471c3a 100%
+    );
+    min-height: 100vh;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 15px;
+}
+
+h1{
+    color: white;
+}
+
+p{
+    margin: 5px 0;
+}
+
+.courses-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.course-card {
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+    color: #f1f5f9;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+    background: rgba(255, 255, 255, 0.5);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.card__header{
+    display: flex;
+    align-items: center;
+    gap:12px;
+    margin-bottom: 12px;
+    max-height: 62px;
+}
+
+.card__icon{
+    height: 60px;
+    width: 60px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.card__image{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.fas.fa-star{
+    color: rgba(14, 111, 167, 0.8)
+}
+
+.fas.fa-users{
+    color: black;
+}
+
+.fas.fa-user{
+    color:black;
+}
+
+.filters {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+#search-input {
+    background: rgba(255, 255, 255, 0.3);
+    color:white;
+    flex-grow: 1;
+    padding: 12px;
+    border: 2px solid #0a3a5c;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+#search-input::placeholder{
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.custom-select {
+    position: relative;
+    min-width: 220px;
+    z-index: 10;
+}
+
+.select-selected {
+    background: rgba(255, 255, 255, 0.3);
+    color: white;
+    padding: 12px 16px;
+    border: 2px solid #0a3a5c;
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    transition: all 0.3s;
+}
+
+.select-selected:hover {
+    background: rgba(255, 255, 255, 0.4);
+}
+
+.select-selected .fas {
+    font-size: 14px;
+}
+
+.select-selected .arrow {
+    transition: transform 0.3s;
+}
+
+.custom-select.open .select-selected .arrow {
+    transform: rotate(180deg);
+}
+
+.select-items {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: rgba(255, 255, 255, 0.95);
+    border: 2px solid #0a3a5c;
+    border-radius: 8px;
+    margin-top: 4px;
+    overflow: hidden;
+    display: none;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.select-items.show {
+    display: block;
+}
+
+.select-item {
+    padding: 12px 16px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #333;
+    transition: background-color 0.2s;
+}
+
+.select-item:hover {
+    background-color: rgba(10, 58, 92, 0.1);
+}
+
+.select-item.active {
+    background-color: rgba(10, 58, 92, 0.2);
+    font-weight: 500;
+}
+
+.select-item .fas {
+    width: 16px;
+    text-align: center;
+    color: #0a3a5c;
+}
+
+.no-results{
+    color: white;
+}
+
+.date-loader{
+    color:white;
+}
